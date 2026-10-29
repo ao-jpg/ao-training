@@ -119,6 +119,15 @@ const TRAINING_DAYS = [
     blurb: "Bracket and adhesive removal by material, the burs and pliers, enamel and gingival safety, and finishing with records and the retainer scan.",
     week: "Clinical Protocols",
     ready: true
+  },
+
+  // ---------- CLINIC OPERATIONS ----------
+  {
+    n: 18, file: "conservation.html", date: "Operations",
+    title: "Supply Conservation & Patient Fees",
+    blurb: "Product limits, the patient fee prices, sweeping and restocking duties, and the backup-supply log.",
+    week: "Clinic Operations",
+    ready: true
   }
 
 ];

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supply Conservation & Patient Fees | AO Clinical Training</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/manual.css">
+<style>
+  .rowlist{border:1px solid var(--rule);border-radius:5px;overflow:hidden;margin:0 0 20px;}
+  .rowlist .r{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:baseline;padding:13px 18px;border-top:1px solid var(--rule);}
+  .rowlist .r:first-child{border-top:0;}
+  .rowlist .r .lab{font-weight:600;color:var(--navy);}
+  .rowlist .r .lab small{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:2px;}
+  .rowlist .r .val{font-family:var(--mono);font-size:14px;color:var(--teal);text-align:right;white-space:nowrap;}
+  .feelist .r .val{font-size:18px;font-weight:600;}
+  .assign{display:grid;grid-template-columns:120px 1fr;gap:10px 16px;margin:0 0 18px;font-size:15px;}
+  .assign .d{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);padding-top:2px;}
+  .assign .m{color:var(--navy);}
+  @media(max-width:560px){.assign{grid-template-columns:90px 1fr;}}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <span class="ao">Alexandria Orthodontics</span>
+  <span class="tag">Clinical Training Manual</span>
+  <a class="home" href="index.html">All days</a>
+</header>
+<div class="sheet">
+
+  <div class="dayhead">
+    <div class="daynum">Clinic Operations</div>
+    <h1>Supply Conservation &amp; Patient Fees</h1>
+    <p class="dayfocus">Conserving clinical supplies, tracking backup stock, and knowing what patients are charged for.</p>
+  </div>
+
+  <div class="note">
+    <span class="calloutlabel">Purpose</span>
+    <p>We are spending too much on clinical supplies. Good inventory control takes consistent conservation, accurate tracking, and clear accountability from every team member. The procedures below are expectations for the entire clinical team and must be followed consistently.</p>
+  </div>
+
+  <div class="objectives">
+    <h3>By the end of this page you will know</h3>
+    <ul>
+      <li>The limits on what we hand out to patients, and which items are chargeable.</li>
+      <li>The current patient fee prices so you can answer patients and route them to the front desk.</li>
+      <li>Your sweeping, restocking, and backup-supply responsibilities.</li>
+      <li>How to log backup stock so we reorder accurately.</li>
+    </ul>
+  </div>
+
+  <h2><span class="h2num">Section 1</span>Supply conservation and patient products</h2>
+  <p>Be mindful of what is given to patients. We should not be handing out goody bags or multiple oral hygiene products at every visit. Distribute supplies according to these limits and checkout procedures.</p>
+
+  <div class="rowlist">
+    <div class="r"><div class="lab">Oral hygiene products<small>Limit to one item per patient per visit. No routine goody bags or multiple items.</small></div><div class="val">1 / visit</div></div>
+    <div class="r"><div class="lab">Rubber bands<small>Give only a small handful. Do not provide more than this.</small></div><div class="val">2 to 3</div></div>
+    <div class="r"><div class="lab">Toothbrush heads<small>Notify the front desk when a patient requests one. The front desk provides it and processes the charge.</small></div><div class="val">Chargeable</div></div>
+    <div class="r"><div class="lab">New toothbrushes<small>Coordinate with the front desk for distribution and payment.</small></div><div class="val">Chargeable</div></div>
+    <div class="r"><div class="lab">Water flossers<small>Coordinate with the front desk for distribution and payment.</small></div><div class="val">Chargeable</div></div>
+    <div class="r"><div class="lab">Gooshy Goo<small>Now a chargeable item as well.</small></div><div class="val">Chargeable</div></div>
+  </div>
+
+  <div class="safety">
+    <span class="calloutlabel">Do not promise chargeable items</span>
+    <p>Do not promise or hand out chargeable items without following the front desk process. If you are unsure about an item or the policy, check with the front desk or office manager first. The front desk has the approved prices and billing instructions.</p>
+  </div>
+
+  <h2><span class="h2num">Section 2</span>Patient fee guide</h2>
+  <p>These are the current prices for items available for purchase at our office. Know them so you can answer a patient and then route them to the front desk, who handles the sale.</p>
+
+  <div class="rowlist feelist">
+    <div class="r"><div class="lab">Electric Toothbrush<small>For everyday oral hygiene</small></div><div class="val">$50</div></div>
+    <div class="r"><div class="lab">Water Flosser<small>Helps clean between teeth and around braces</small></div><div class="val">$50</div></div>
+    <div class="r"><div class="lab">Replacement Brush Heads<small>Replacement heads for the electric toothbrush</small></div><div class="val">$10</div></div>
+    <div class="r"><div class="lab">Grin Scope Replacement<small>Replacement Grin Scope device</small></div><div class="val">$25</div></div>
+    <div class="r"><div class="lab">Gooshy Goo<small>Orthodontic comfort product</small></div><div class="val">$10</div></div>
+  </div>
+  <div class="note">
+    <span class="calloutlabel">The sale goes through the front desk</span>
+    <p>Techs should know these prices, but the front desk provides the item and processes the charge. If a patient has questions beyond the price, send them to the team up front.</p>
+  </div>
+
+  <h2><span class="h2num">Section 3</span>End-of-day sweeping and trash</h2>
+  <p>Each pair below is responsible for sweeping and trash collection on their assigned day. These duties must be done before leaving.</p>
+  <div class="assign">
+    <div class="d">Tuesday</div><div class="m">Karina and Sofia</div>
+    <div class="d">Wednesday</div><div class="m">Martina and Bao</div>
+    <div class="d">Thursday</div><div class="m">Jocelyn and Taoufik</div>
+    <div class="d">Friday</div><div class="m">Jasmin and Randy</div>
+    <div class="d">Saturday</div><div class="m">Nataly</div>
+  </div>
+  <ul>
+    <li>Do not leave until sweeping is complete and the trash has been changed.</li>
+    <li>If you forget your assigned day, check the whiteboard in Steri 2 or the clinical calendar.</li>
+    <li>You should get a notification when you are assigned to sweep. Pay attention to these reminders.</li>
+  </ul>
+
+  <h2><span class="h2num">Section 4</span>Backup supplies and storage closet rules</h2>
+  <p>A backup inventory form tracks supplies taken from backup stock so we can order accurately for the following month. <a href="https://docs.google.com/forms/d/e/1FAIpQLSfaIu5_4mMMvVsHWDHj-GbDcK6sKbzBT1eApIO7MXahkukS3g/viewform" target="_blank" rel="noopener">Open the Backup Log form</a>.</p>
+  <ul>
+    <li>When an item runs out in the storage closet, take the replacement from the backup supplies in the conference room cabinets.</li>
+    <li>Every time you take an item from backup supplies, complete the quick form. This is required so we know what to reorder.</li>
+    <li>Opened items must <strong>not</strong> be returned to the storage closet. Once an item is opened, place it on the designated cart.</li>
+    <li>Returning opened items to storage throws off the monthly inventory counts and makes it hard to know what is available.</li>
+  </ul>
+  <div class="safety">
+    <span class="calloutlabel">Required</span>
+    <p>Use the backup form every time. Do not skip this step, even if you only take one item.</p>
+  </div>
+
+  <h2><span class="h2num">Section 5</span>Tuesday morning restocking</h2>
+  <p>Two team members come in Tuesday mornings to restock. Assignments alternate weekly and are scheduled through Google Calendar. Check your calendar notifications and confirm your assigned date.</p>
+  <div class="assign">
+    <div class="d">Week 1</div><div class="m">Sofia and Nataly</div>
+    <div class="d">Week 2</div><div class="m">Martina and Jocelyn</div>
+    <div class="d">Week 3</div><div class="m">Back to Sofia and Nataly</div>
+  </div>
+  <h3>Restocking responsibilities</h3>
+  <ul>
+    <li>One person handles Rooms 1 to 4.</li>
+    <li>The other handles the open bay and Chair 9.</li>
+    <li>Everything in your assigned area must be restocked. Do not leave items unfinished without communicating it.</li>
+    <li>If you cannot complete an item, notify the midway restocker so it gets addressed.</li>
+  </ul>
+  <h3>Midway restocker</h3>
+  <p>The midway restocker comes in every other Thursday to handle items that still need attention. Taoufik currently has this role, and it will eventually alternate with another team member. If anything is left incomplete during Tuesday restocking, you must let the midway restocker know.</p>
+
+  <h2><span class="h2num">Section 6</span>Accountability and communication</h2>
+  <p>These procedures only work if everyone follows them consistently. Each team member is expected to complete assigned tasks, track backup supplies, respect product limits, and communicate clearly when something is missing or cannot be completed. Do not assume someone else will notice or take care of it.</p>
+  <div class="watch">
+    <span class="calloutlabel">Why this matters</span>
+    <p>The point of these changes is to control supply costs, keep inventory accurate, keep clinical spaces clean and prepared, and make responsibilities clear. Thank you for taking these expectations seriously and doing your part.</p>
+  </div>
+
+  <div class="checklist" data-day="18">
+    <h3>Quick reference checklist</h3>
+    <label><input type="checkbox" id="cons1"><span>One oral hygiene product per patient per visit, no routine goody bags.</span></label>
+    <label><input type="checkbox" id="cons2"><span>Only 2 to 3 rubber bands per patient.</span></label>
+    <label><input type="checkbox" id="cons3"><span>Follow front desk charging for toothbrush heads, new toothbrushes, water flossers, and Gooshy Goo.</span></label>
+    <label><input type="checkbox" id="cons4"><span>Complete assigned sweeping and change the trash before leaving.</span></label>
+    <label><input type="checkbox" id="cons5"><span>Complete the backup form every time backup supplies are taken.</span></label>
+    <label><input type="checkbox" id="cons6"><span>Keep opened items on the designated cart, not in the storage closet.</span></label>
+    <label><input type="checkbox" id="cons7"><span>Check Google Calendar for Tuesday restocking assignments.</span></label>
+    <label><input type="checkbox" id="cons8"><span>Fully restock your assigned area and report anything unfinished to the midway restocker.</span></label>
+    <div class="progressbar"><div></div></div>
+    <div class="progresstext"></div>
+  </div>
+
+  <nav class="pager" data-day="18"></nav>
+</div>
+<script src="days.js"></script>
+<script src="assets/manual.js"></script>
+</body>
+</html>
