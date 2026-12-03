@@ -120,6 +120,13 @@ const TRAINING_DAYS = [
     week: "Clinical Protocols",
     ready: true
   },
+  {
+    n: 19, file: "consult-for-debond.html", date: "Protocol",
+    title: "Consult for Debond (CFD)",
+    blurb: "The final evaluation before a debond is scheduled: prepare, interview, evaluate, confirm retention, brief the doctor, and document with the correct GPS duration.",
+    week: "Clinical Protocols",
+    ready: true
+  },
 
   // ---------- CLINIC OPERATIONS ----------
   {
@@ -188,6 +195,9 @@ const DRIVE_VIDEOS = {
   // Debond lesson
   "debond-full-procedure":     "1sS2B7xGdtQtRrs0TgG8wVr8PmIr8W4Lw",
   "debond-note":               "1YqxGGNI6vmUBP4CWO9gsiDrSGki4ZeHI",
+
+  // Consult for Debond lesson
+  "cfd-full-walkthrough":      "11jLPer4u4myW4oWwgouRCFwzrwSY3zfN",
 
   // ----- Lesson 3 (Drive: Video - Open / Day 3) -----
   "l3-adjustment-pack-setup":  "1fSpCYN2vd9tolGfVY-kqfRh7XRy3kAa6",   // Day 3 Adjustment pack Setup.mp4
