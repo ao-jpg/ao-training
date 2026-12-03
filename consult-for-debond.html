@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consult for Debond (CFD) | AO Clinical Training</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/manual.css">
+<style>
+  /* CFD-specific helpers, built on the portal tokens */
+  .stagestrip{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 24px;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;}
+  .stagestrip span{background:var(--navy);color:#fff;padding:8px 11px;border-radius:4px;}
+  .stagestrip span.on{background:var(--teal);}
+  .stagestrip span.end{background:var(--green);}
+  .stagestrip i{color:var(--rule);font-style:normal;}
+  figure.info{margin:0 0 26px;}
+  figure.info img{width:100%;border:1px solid var(--rule);border-radius:6px;display:block;background:var(--wash);}
+  figure.info.portrait img{max-width:520px;margin:0 auto;}
+  figure.info figcaption{font-size:13px;color:var(--muted);margin-top:9px;}
+  .svgfig{margin:0 0 26px;text-align:center;}
+  .svgfig svg{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:6px;background:var(--paper);}
+  .svgfig figcaption{font-size:13px;color:var(--muted);margin-top:9px;}
+  .cmp2{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:6px;overflow:hidden;margin:0 0 22px;}
+  .cmp2 > div{background:var(--paper);padding:13px 16px;font-size:14.5px;}
+  .cmp2 .hd{background:var(--wash);font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .cmp2 .avoid .hd,.cmp2 .avoid{color:#6E241A;}
+  .copyblock{position:relative;}
+  .copyblock .copybtn{position:absolute;top:10px;right:10px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;
+    background:var(--navy);color:#fff;border:0;border-radius:3px;padding:6px 10px;cursor:pointer;}
+  .copyblock .copybtn:hover{background:var(--teal);}
+  .copyblock pre{white-space:pre-wrap;font-family:var(--mono);font-size:13px;line-height:1.6;color:var(--ink);
+    background:var(--wash);border:1px solid var(--rule);border-left:3px solid var(--teal);border-radius:4px;padding:16px 18px;margin:0 0 20px;overflow-x:auto;}
+  .qcwrap{border:1px solid var(--rule);border-radius:6px;padding:4px 18px 14px;margin:0 0 22px;}
+  .qcwrap ul{list-style:none;padding:0;margin:14px 0 0;}
+  .qcwrap li{margin:0;border-top:1px solid var(--rule);}
+  .qcwrap li:first-child{border-top:0;}
+  .qcwrap label{display:flex;gap:11px;align-items:flex-start;padding:11px 2px;cursor:pointer;font-size:15px;}
+  .qcwrap input{margin-top:3px;width:17px;height:17px;flex:none;}
+  .qcwrap .resetrow{margin-top:12px;}
+  .qcwrap .resetbtn{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--paper);
+    border:1px solid var(--rule);border-radius:3px;padding:7px 12px;cursor:pointer;color:var(--muted);}
+  .qcwrap .resetbtn:hover{border-color:var(--teal);color:var(--teal);}
+  .lightbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 20px;}
+  .lightbar .chip{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:#fff;padding:10px 16px;border-radius:5px;}
+  .lightbar .green{background:var(--green);}
+  .lightbar .blue{background:#1C4D8F;}
+  .lightbar .arrow{font-size:20px;color:var(--muted);}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <span class="ao">Alexandria Orthodontics</span>
+  <span class="tag">Clinical Training Manual</span>
+  <a class="home" href="index.html">All days</a>
+</header>
+<div class="sheet">
+
+  <div class="dayhead">
+    <div class="daynum">Clinical Protocol</div>
+    <h1>Consult for Debond (CFD)</h1>
+    <p class="dayfocus">The final evaluation before braces removal is scheduled. The technician prepares, educates, observes and documents so the orthodontist can make an efficient, informed decision with the patient and guardian.</p>
+  </div>
+
+  <nav class="qnav">
+    <a href="#prepare">1 Prepare</a>
+    <a href="#interview">2 Interview</a>
+    <a href="#evaluate">3 Evaluate</a>
+    <a href="#midlines">4 Midlines</a>
+    <a href="#retention">5 Retention</a>
+    <a href="#briefing">6 Briefing</a>
+    <a href="#scenarios">7 Scenarios</a>
+    <a href="#qc">8 QC &amp; Notes</a>
+    <a href="#practice">9 Practice</a>
+  </nav>
+
+  <p class="lede">This is not the debond appointment. It is the evaluation that decides whether a debond gets scheduled. You observe, measure and report within your training; the orthodontist diagnoses, determines the endpoint, approves retention, and authorizes debonding. Never promise removal or independently prescribe treatment.</p>
+
+  <div class="note">
+    <span class="calloutlabel">Scope of responsibility</span>
+    <p>Technicians think independently, not practice independently. Your job is to make the doctor's decision easier, more efficient and better informed. The orthodontist makes the final call, every time.</p>
+  </div>
+
+  <figure>
+    <video controls preload="metadata" data-kind="Video" data-title="Consult for Debond, Full Walkthrough"
+           data-note="The full CFD appointment, start to finish."
+           data-file="video/cfd-full-walkthrough.mp4">
+      <source src="video/cfd-full-walkthrough.mp4" type="video/mp4" onerror="mediaPending(this)">
+    </video>
+    <figcaption><span class="medialabel">Watch first</span>The complete consult for debond, start to finish. Video slot is configurable; the narrated version will play here once added.</figcaption>
+  </figure>
+
+  <div class="objectives">
+    <h3>By the end of this lesson you will be able to</h3>
+    <ul>
+      <li>Prepare for a CFD by reviewing treatment time, notes and finishing objectives.</li>
+      <li>Interview the patient and guardian, gather feedback, and document it in the treatment card.</li>
+      <li>Record clinical observations without making independent diagnoses.</li>
+      <li>Address the retention plan, confirm LBR status, and complete the scan when indicated.</li>
+      <li>Brief the doctor in 30 seconds and run the GREEN to BLUE light bar correctly.</li>
+      <li>Handle the three outcomes and write a complete CFD note with the correct GPS duration.</li>
+    </ul>
+  </div>
+
+  <div class="stagestrip">
+    <span class="on">PREPARE</span><i>&rarr;</i><span>SEAT &amp; INTERVIEW</span><i>&rarr;</i><span>EVALUATE</span><i>&rarr;</i><span>ADDRESS RETENTION</span><i>&rarr;</i><span>BRIEF DOCTOR</span><i>&rarr;</i><span>CONFIRM DECISION</span><i>&rarr;</i><span class="end">FINISH &amp; DOCUMENT</span>
+  </div>
+
+  <h2 id="prepare"><span class="h2num">Section 1</span>Prepare before the appointment</h2>
+
+  <h3>At the previous adjustment</h3>
+  <p>Set expectations early. Explain that the CFD is an evaluation, not braces removal. Ask the patient to examine their smile and bite and to discuss any concerns with family. Introduce lingual bonded retainers (LBRs) early and document whether they are included in treatment.</p>
+  <div class="modelnote"><span class="q">Suggested script</span>At your next appointment we will evaluate whether you are ready to get your braces off. Look closely at your smile and bite, and let us know if there is anything you would like improved.</div>
+
+  <h3>Before the morning huddle: treatment time</h3>
+  <ul>
+    <li>Review estimated treatment duration, elapsed time and remaining months.</li>
+    <li>Identify deadlines such as graduation or a relocation.</li>
+    <li>If the patient is beyond estimated treatment time, flag the need for the doctor to set a realistic endpoint. Perfection is not always the goal.</li>
+  </ul>
+  <div class="note">
+    <span class="calloutlabel">Documentation note</span>
+    <p>A de-identified Dolphin treatment-time screenshot belongs here once approved. The original is withheld because it contains patient information.</p>
+  </div>
+
+  <h3>Review treatment notes</h3>
+  <ul>
+    <li>Identify specific remaining objectives, finishing bends, elastic instructions and previous patient concerns.</li>
+    <li>Review the LBR and smart retainer plans; check whether front desk updates are needed.</li>
+    <li>Identify patients who need extra attention or continuity with a designated technician.</li>
+    <li>Review the history of missed appointments, late arrivals, broken brackets, poor oral hygiene, treatment changes and elastic noncompliance. Note estimated versus actual months in treatment.</li>
+  </ul>
+
+  <h3>Prepare the chair</h3>
+  <p>Have the adjustment setup, sunglasses and face mirror ready. Open Dolphin Management and the relevant imaging, Grin or ULab as applicable.</p>
+
+  <h2 id="interview"><span class="h2num">Section 2</span>Seat the patient and gather feedback</h2>
+
+  <p>Briefly remind the patient that this visit determines readiness for a future debond. Give them a face mirror and time to inspect their teeth. Ask before beginning the adjustment:</p>
+  <ul>
+    <li>Are you happy with how your teeth look?</li>
+    <li>Is there anything you would like improved before removal?</li>
+    <li>Are you happy with how your teeth bite together?</li>
+    <li>What does your parent or guardian think? Do you feel ready?</li>
+  </ul>
+
+  <div class="cmp2">
+    <div class="hd">If the patient is satisfied</div>
+    <div class="hd">If there are concerns</div>
+    <div>Confirm guardian satisfaction and, for minors, explicit parental or legal-guardian approval, pending orthodontist approval. Evaluate the established finishing objectives and retention status. Prepare a recommendation for the doctor, but do not guarantee approval.</div>
+    <div>Identify the exact concern and the affected teeth or areas. Review treatment duration and any deadline. Document the feedback and consider a private or conference-room discussion. Check whether smart retainers have been discussed for fine refinements.</div>
+  </div>
+
+  <div class="safety">
+    <span class="calloutlabel">Save it before the doctor presentation</span>
+    <p>Record the patient and parent discussion in the Dolphin treatment card before you present to the doctor: smile satisfaction, bite satisfaction, each specific concern, approval status (yes / no / pending / not applicable), and any relevant desired finish date.</p>
+  </div>
+
+  <figure class="info">
+    <img loading="lazy" alt="CFD treatment card documentation examples: a satisfied patient note and an outstanding-concerns note, with a documentation checklist"
+         src="img/cfd-documentation-examples.png" data-kind="Infographic" data-title="CFD Treatment Card Documentation"
+         data-note="Example feedback notes for a satisfied patient and for a patient with outstanding concerns." data-file="img/cfd-documentation-examples.png" onerror="mediaPending(this)">
+    <figcaption>Example treatment-card documentation for a satisfied patient and for a patient with outstanding concerns.</figcaption>
+  </figure>
+
+  <h3>Professional communication</h3>
+  <p>Be transparent about concerns, but leave clinical interpretation and treatment decisions to the doctor. Do not present minor observations as reasons to delay removal.</p>
+  <div class="cmp2">
+    <div class="hd avoid">Avoid</div>
+    <div class="hd">Instead</div>
+    <div class="avoid">Your midline is off.</div><div>I am recording final measurements for the doctor.</div>
+    <div class="avoid">Your bite is not right.</div><div>The doctor will evaluate how your teeth fit together.</div>
+    <div class="avoid">You need several more months.</div><div>The doctor will discuss whether additional treatment is beneficial.</div>
+    <div class="avoid">You are definitely getting your braces off next time.</div><div>The doctor will confirm whether we can schedule your debond.</div>
+  </div>
+
+  <h2 id="evaluate"><span class="h2num">Section 3</span>Preliminary evaluation: alignment and bite</h2>
+  <p>Use a consistent sequence. Review the doctor's established objectives and record observations, not independent diagnoses. Remove wires only as delegated, and mark areas for review.</p>
+
+  <h3>Alignment, spaces and symmetry</h3>
+  <ul>
+    <li>Check rotations, uneven incisal edges, teeth positioned high or low, in or out, and previously noted finishing bends.</li>
+    <li>Check both arches for residual spaces and document the location. Maintain the prescribed power chain or lace ties to prevent reopening.</li>
+    <li>Compare right and left sides, especially canine position and symmetry.</li>
+  </ul>
+
+  <h3>Overjet (OJ)</h3>
+  <p>Horizontal overlap of the upper and lower incisors. With a plastic ruler, measure from the anterior surface of the lower incisor to the incisal edge of the most protruded upper incisor, in the doctor-specified bite position.</p>
+
+  <h3>Overbite (OB)</h3>
+  <p>Vertical overlap of the upper and lower incisors. Observe and record the actual measurement. Ask about elastic compliance and document the actual reported hours per day versus prescribed wear, especially for overjet, open bite or underbite concerns.</p>
+
+  <details class="qa">
+    <summary>Source reference ranges (descriptive, not debond thresholds)</summary>
+    <div class="ans">
+      <p>These ranges come from the source manual and are for recognition only. Boundaries overlap or leave gaps. Record actual measurements and defer interpretation to the orthodontist. They are not independent debond criteria.</p>
+      <ul>
+        <li><strong>Overjet:</strong> decreased 1 mm or less; normal 1 to 2 mm; increased 3 mm or more.</li>
+        <li><strong>Overbite:</strong> open below 0 mm; limited 0 to 1 mm; normal 1 to 3 mm; deep 3 mm or more.</li>
+        <li><strong>Crowding:</strong> ideal 0 to 1 mm; mild 2 to 3 mm; moderate 4 to 6 mm; severe 7 to 10 mm.</li>
+      </ul>
+      <p class="calloutlabel" style="color:var(--muted)">Illustrative clinical photos are pending permissions and clinical review, so they are not shown here.</p>
+    </div>
+  </details>
+
+  <h2 id="midlines"><span class="h2num">Section 4</span>Midlines and finishing observations</h2>
+
+  <h3>Dental midlines</h3>
+  <p>The facial midline is the approximate vertical center of the face. The upper dental midline lies between the upper central incisors; the lower dental midline lies between the lower central incisors.</p>
+
+  <div class="svgfig">
+    <svg viewBox="0 0 420 240" role="img" aria-labelledby="mid1t mid1d" width="420" height="240">
+      <title id="mid1t">Facial and dental midline reference</title>
+      <desc id="mid1d">A frontal face schematic showing the facial midline, the upper dental midline between the upper central incisors, and the lower dental midline between the lower central incisors.</desc>
+      <ellipse cx="210" cy="120" rx="92" ry="112" fill="none" stroke="#16294A" stroke-width="2"/>
+      <line x1="210" y1="8" x2="210" y2="232" stroke="#0E6E76" stroke-width="2" stroke-dasharray="6 5"/>
+      <rect x="150" y="150" width="120" height="30" rx="4" fill="#F4F6F9" stroke="#16294A" stroke-width="1.5"/>
+      <rect x="150" y="182" width="120" height="26" rx="4" fill="#F4F6F9" stroke="#16294A" stroke-width="1.5"/>
+      <line x1="210" y1="150" x2="210" y2="180" stroke="#A32020" stroke-width="2.5"/>
+      <line x1="210" y1="182" x2="210" y2="206" stroke="#1C4D8F" stroke-width="2.5"/>
+      <text x="300" y="22" font-family="IBM Plex Mono, monospace" font-size="11" fill="#0E6E76">facial midline</text>
+      <text x="300" y="168" font-family="IBM Plex Mono, monospace" font-size="11" fill="#A32020">upper dental</text>
+      <text x="300" y="198" font-family="IBM Plex Mono, monospace" font-size="11" fill="#1C4D8F">lower dental</text>
+    </svg>
+    <figcaption>Illustrative schematic. Facial midline (teal dashed), upper dental midline (red), lower dental midline (blue). Pending clinical review.</figcaption>
+  </div>
+
+  <ul>
+    <li>Have the patient sit upright in a natural head position and view directly from the front.</li>
+    <li>Compare the upper dental midline with the facial midline while smiling.</li>
+    <li>Have the patient bite together and compare the lower to the upper dental midline.</li>
+    <li>Record the discrepancy in millimeters and the direction from the patient's perspective.</li>
+  </ul>
+
+  <div class="svgfig">
+    <svg viewBox="0 0 540 180" role="img" aria-labelledby="mid2t mid2d" width="540" height="180">
+      <title id="mid2t">Midline discrepancy patterns</title>
+      <desc id="mid2d">Three frontal diagrams labeled from the patient perspective: coincident midlines, lower shifted to the patient's right, and lower shifted to the patient's left.</desc>
+      <g>
+        <rect x="30" y="40" width="100" height="26" rx="3" fill="#F4F6F9" stroke="#16294A" stroke-width="1.3"/>
+        <rect x="30" y="68" width="100" height="24" rx="3" fill="#F4F6F9" stroke="#16294A" stroke-width="1.3"/>
+        <line x1="80" y1="40" x2="80" y2="66" stroke="#A32020" stroke-width="2.4"/>
+        <line x1="80" y1="68" x2="80" y2="90" stroke="#1C4D8F" stroke-width="2.4"/>
+        <text x="80" y="118" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#2E7D32">coincident</text>
+      </g>
+      <g>
+        <rect x="220" y="40" width="100" height="26" rx="3" fill="#F4F6F9" stroke="#16294A" stroke-width="1.3"/>
+        <rect x="220" y="68" width="100" height="24" rx="3" fill="#F4F6F9" stroke="#16294A" stroke-width="1.3"/>
+        <line x1="270" y1="40" x2="270" y2="66" stroke="#A32020" stroke-width="2.4"/>
+        <line x1="284" y1="68" x2="284" y2="90" stroke="#1C4D8F" stroke-width="2.4"/>
+        <text x="270" y="118" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#16294A">lower to patient R</text>
+      </g>
+      <g>
+        <rect x="410" y="40" width="100" height="26" rx="3" fill="#F4F6F9" stroke="#16294A" stroke-width="1.3"/>
+        <rect x="410" y="68" width="100" height="24" rx="3" fill="#F4F6F9" stroke="#16294A" stroke-width="1.3"/>
+        <line x1="460" y1="40" x2="460" y2="66" stroke="#A32020" stroke-width="2.4"/>
+        <line x1="446" y1="68" x2="446" y2="90" stroke="#1C4D8F" stroke-width="2.4"/>
+        <text x="460" y="118" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#16294A">lower to patient L</text>
+      </g>
+      <text x="270" y="150" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="#5A6879">Directions labeled from the patient's perspective</text>
+    </svg>
+    <figcaption>Illustrative schematic. Example: L midline 1 mm to the patient's L relative to U. A minor discrepancy does not automatically prevent debonding; the orthodontist determines its significance.</figcaption>
+  </div>
+
+  <h3>Other finishing observations</h3>
+  <ul>
+    <li><strong>Incisor inclination and torque:</strong> note visible differences and previously documented objectives. The doctor decides whether correction is needed.</li>
+    <li><strong>Black triangles:</strong> open gingival embrasures may be an aesthetic concern. Discuss patient concerns and flag possible extra treatment time without promising elimination.</li>
+    <li><strong>Smile line:</strong> observe whether the upper incisal edges follow the lower lip curvature.</li>
+    <li><strong>Occlusal cant:</strong> record apparent tilt. Use the supplemental tongue-blade technique only when instructed.</li>
+  </ul>
+
+  <div class="svgfig">
+    <svg viewBox="0 0 540 170" role="img" aria-labelledby="fin1t fin1d" width="540" height="170">
+      <title id="fin1t">Finishing detail schematics</title>
+      <desc id="fin1d">Three labeled panels illustrating incisor inclination, black triangles between teeth, and the smile arc following the lower lip.</desc>
+      <g>
+        <path d="M40 40 l18 70 M78 40 l-6 70" stroke="#16294A" stroke-width="2" fill="none"/>
+        <text x="60" y="140" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#16294A">inclination</text>
+      </g>
+      <g>
+        <path d="M210 48 L230 112 L250 48 Z" fill="none" stroke="#16294A" stroke-width="1.6"/>
+        <path d="M250 48 L270 112 L290 48 Z" fill="none" stroke="#16294A" stroke-width="1.6"/>
+        <path d="M230 112 L250 112 L250 96 Z" fill="#A32020" opacity="0.5"/>
+        <text x="250" y="140" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#A32020">black triangle</text>
+      </g>
+      <g>
+        <path d="M400 60 Q460 92 520 60" fill="none" stroke="#1C4D8F" stroke-width="2"/>
+        <path d="M400 78 Q460 118 520 78" fill="none" stroke="#0E6E76" stroke-width="2"/>
+        <text x="460" y="140" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#0E6E76">smile arc</text>
+      </g>
+    </svg>
+    <figcaption>Illustrative schematic. Incisor inclination, a black triangle between teeth, and the incisal smile arc against the lower lip. Pending clinical review.</figcaption>
+  </div>
+
+  <h2 id="retention"><span class="h2num">Section 5</span>Retention and preliminary readiness</h2>
+
+  <h3>Lingual bonded retainers (LBRs)</h3>
+  <ul>
+    <li>Review original photographs for prior spaces and rotations.</li>
+    <li>Confirm whether LBRs are included or already planned. Educate the patient using Public, Orthodontic videos, Retainers.</li>
+    <li>If an LBR is indicated by the established plan, prepare the digital scan. If anterior finishing bends were made, reinsert wires before scanning per AO protocol.</li>
+    <li>Record the LBR plan at the bottom of the treatment notes and communicate fabrication requirements.</li>
+    <li>Review any previously discussed smart retainer plan. Do not independently promise refinements.</li>
+  </ul>
+
+  <div class="svgfig">
+    <svg viewBox="0 0 520 180" role="img" aria-labelledby="ret1t ret1d" width="520" height="180">
+      <title id="ret1t">Retention options</title>
+      <desc id="ret1d">Schematics of an upper lingual bonded retainer, a lower lingual bonded retainer, and a clear removable retainer.</desc>
+      <g>
+        <path d="M40 60 Q90 20 140 60" fill="none" stroke="#16294A" stroke-width="2"/>
+        <path d="M52 56 Q90 30 128 56" fill="none" stroke="#0E6E76" stroke-width="3"/>
+        <text x="90" y="92" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#16294A">upper LBR 3-3</text>
+      </g>
+      <g>
+        <path d="M200 40 Q250 80 300 40" fill="none" stroke="#16294A" stroke-width="2"/>
+        <path d="M212 44 Q250 70 288 44" fill="none" stroke="#0E6E76" stroke-width="3"/>
+        <text x="250" y="92" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#16294A">lower LBR 3-3</text>
+      </g>
+      <g>
+        <path d="M360 36 Q420 20 480 36 L476 74 Q420 60 364 74 Z" fill="#EAF3F4" stroke="#1C4D8F" stroke-width="2"/>
+        <text x="420" y="100" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#1C4D8F">clear retainer</text>
+      </g>
+      <text x="260" y="150" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="#5A6879">Use approved illustrations or AO photos once available</text>
+    </svg>
+    <figcaption>Illustrative schematic. Upper and lower lingual bonded retainers and a clear removable retainer. Pending clinical review.</figcaption>
+  </div>
+
+  <div class="modelnote"><span class="q">Suggested script</span>Looking back at your original pictures, we can see how much your teeth have changed. Retainers help maintain these results. A bonded retainer is a small wire behind the front teeth. The doctor will confirm which options are best for you.</div>
+
+  <h3>Current AO LBR workflow</h3>
+  <p>The front desk or TC handles financial discussions and the automated CFD email that includes LBR education. Confirm whether LBRs are included in treatment, previously accepted, declined or undecided, and verify the planned arches (upper 3-3, lower 3-3, or both). Refer undecided families and financial questions to the front desk or TC, confirm the final decision and document it. If committed, complete the intraoral scan at the end of the appointment, verify scan quality, save and document completion. Do not assume a retainer commitment. Confirm scheduling for nonstandard retainer configurations with the front desk.</p>
+
+  <figure class="info">
+    <img loading="lazy" alt="Confirm LBR status workflow: committed to LBRs, no LBRs or opted out, and undecided or financial questions, each with its scheduling pathway"
+         src="img/cfd-confirm-lbr-status.png" data-kind="Infographic" data-title="Confirm LBR Status"
+         data-note="Three LBR pathways with GPS scheduling for each." data-file="img/cfd-confirm-lbr-status.png" onerror="mediaPending(this)">
+    <figcaption>The three LBR pathways and the GPS scheduling that follows each. iTero is the scanner used for LBR scans; this is an equipment reference, not a full scanning protocol.</figcaption>
+  </figure>
+
+  <h3>Three preliminary readiness categories</h3>
+  <ol>
+    <li><strong>Appears ready:</strong> patient and guardian satisfied, established objectives appear met, retention addressed. Recommend final doctor evaluation.</li>
+    <li><strong>Appears ready with details to review:</strong> minor midline, alignment, torque or aesthetic considerations. Document them and let the doctor determine significance.</li>
+    <li><strong>Significant outstanding concerns:</strong> dissatisfaction, incomplete objectives or conflicting expectations. Prepare a detailed briefing and consider a private discussion.</li>
+  </ol>
+  <div class="note">
+    <span class="calloutlabel">Decision principle</span>
+    <p>Patient satisfaction alone is not approval. A minor discrepancy alone is not a reason to prolong treatment. The technician gathers information and recommends the next discussion; the orthodontist makes the decision.</p>
+  </div>
+
+  <h2 id="briefing"><span class="h2num">Section 6</span>Doctor briefing and appointment completion</h2>
+
+  <h3>Before activating the light bar</h3>
+  <p>Have your notes, treatment timeline, patient and guardian feedback, observations, elastic compliance, relevant photographs, retention plan and preliminary assessment ready. Escalate earlier if needed. Save the patient and parent discussion first, review all final objectives and check off completed goals.</p>
+
+  <div class="lightbar">
+    <span class="chip green">GREEN</span>
+    <span class="arrow">&rarr;</span>
+    <span class="chip blue">BLUE</span>
+    <span style="font-size:14px;color:var(--muted);">Change the light bar from GREEN to BLUE when you are ready to meet the doctor in the conference room for the CFD. This is not debond approval.</span>
+  </div>
+
+  <h3>Extended treatment and compliance review</h3>
+  <p>For unresolved concerns, determine actual versus estimated treatment time and review elastic compliance, missed visits, late arrivals, broken brackets, hygiene issues and treatment changes. Flag six months or more beyond estimated treatment time when noncompliance contributes; a treatment extension and additional fees may apply, but not automatically. If CS5 springs are considered for noncompliance, they carry a separate additional appliance cost on top of any extended-treatment fees. The TC or office manager confirms financial arrangements; the orthodontist determines treatment.</p>
+
+  <h3>The 30-second briefing: five components</h3>
+  <ol>
+    <li>Treatment time: ahead, on schedule or overdue, and any deadline.</li>
+    <li>Patient and guardian satisfaction.</li>
+    <li>Clinical observations and specific remaining objectives.</li>
+    <li>Retention: LBRs, scan status, smart retainers if applicable.</li>
+    <li>Preliminary readiness recommendation.</li>
+  </ol>
+  <div class="modelnote"><span class="q">Example briefing, patient ready</span>Within estimated treatment time. Patient and mom are happy. Alignment looks good and spaces are closed. Lower midline about 1 mm left of upper. Elastic compliance reported good. LBRs discussed and original photos reviewed. I think the patient is ready for your final evaluation.</div>
+  <div class="modelnote"><span class="q">Example briefing, concerns remain</span>Two months over estimated time. Patient feels ready, but mom has concerns about the upper front teeth and smile line. They want removal before graduation. I have documented the concerns and would like to discuss privately.</div>
+
+  <h2 id="scenarios"><span class="h2num">Section 7</span>The three outcomes</h2>
+  <p>Only the orthodontist authorizes debond. Your job is to document the outcome clearly and schedule the correct next step.</p>
+
+  <h3>Scenario A: patient ready for debond</h3>
+  <figure class="info">
+    <img loading="lazy" alt="Scenario A ready for debond: case summary, clinical status, retention plan and next step"
+         src="img/cfd-scenario-a-summary.png" data-kind="Infographic" data-title="Scenario A, Ready for Debond"
+         data-note="Example case, 23 of 24 months, satisfied patient and parent, approved upper and lower LBR plan." data-file="img/cfd-scenario-a-summary.png" onerror="mediaPending(this)">
+    <figcaption>Example case: 23 of 24 months, satisfied patient and parent, approved upper and lower LBR plan.</figcaption>
+  </figure>
+  <div class="modelnote"><span class="q">Example briefing</span>The patient is here for the consult for debond and is 23 out of 24 months in treatment. He is ready for debond. The patient and parent have both agreed to lingual bonded retainers on upper 3-3 and lower 3-3. We will take a scan at this appointment.</div>
+  <p>If approved for debond: confirm the next appointment, document the approval and retention plan, complete the indicated scan and prescribed finishing work, and maintain closed spaces. Coordinate debond scheduling with the front desk.</p>
+  <div class="note">
+    <span class="calloutlabel">GPS note</span>
+    <p>"90 min Debond with LBRs (Upper 3-3 and Lower 3-3)" or "60 min Debond without LBRs" as applicable. Confirm retainer status and scan completion with the front desk before checkout. If undecided, settle the decision and the correct appointment length before scheduling.</p>
+  </div>
+  <figure class="info">
+    <img loading="lazy" alt="Scenario A workflow: confirm ready, review LBR status, communicate with front desk, documentation, before the patient leaves"
+         src="img/cfd-scenario-a-workflow.png" data-kind="Infographic" data-title="Scenario A Workflow"
+         data-note="Approved debond workflow: LBRs, documentation and scheduling." data-file="img/cfd-scenario-a-workflow.png" onerror="mediaPending(this)">
+    <figcaption>The approved-debond workflow, start to finish.</figcaption>
+  </figure>
+
+  <h3>Scenario B: patient not ready</h3>
+  <figure class="info">
+    <img loading="lazy" alt="Scenario B more treatment needed: case summary, compliance history, clinical status and possible financial implications"
+         src="img/cfd-scenario-b-summary.png" data-kind="Infographic" data-title="Scenario B, More Treatment Needed"
+         data-note="Example case, 31 of 24 months, residual overjet and compliance concerns." data-file="img/cfd-scenario-b-summary.png" onerror="mediaPending(this)">
+    <figcaption>Example case: 31 of 24 months, residual overjet and compliance concerns.</figcaption>
+  </figure>
+  <div class="modelnote"><span class="q">Example briefing</span>The patient is 31 out of 24 months in treatment. Patient and parent remain concerned about overjet. He reports wearing elastics mostly at night and has a history of missed visits and broken brackets. LBRs are undecided. Please evaluate the bite and advise on additional treatment; I will coordinate any fee review with TC or OM.</div>
+  <p>If additional treatment is required: reinforce the doctor's explanation of the remaining objectives and timing. Carry the specific alignment, spacing, midline, bite, smile line or cant, and elastic objectives into the next-visit note. Confirm the follow-up plan and patient deadlines. Avoid a vague "CFD next visit" note.</p>
+  <div class="note">
+    <span class="calloutlabel">GPS note</span>
+    <p>"40 min Consult for Debond" for a repeat evaluation until ready. Weeks out depend on the movements required, the doctor's instructions and whether treatment is expedited. Document detailed remaining objectives in the Next Visit notes, and put any requested or required finish date in both the Treatment Notes and the Next Visit notes. Do not guarantee a date.</p>
+  </div>
+  <figure class="info">
+    <img loading="lazy" alt="Scenario B workflow: confirm why not ready, review compliance and treatment factors, schedule the next consultation, documentation, before the patient leaves"
+         src="img/cfd-scenario-b-workflow.png" data-kind="Infographic" data-title="Scenario B Workflow"
+         data-note="Continued-treatment workflow, documentation and follow-up." data-file="img/cfd-scenario-b-workflow.png" onerror="mediaPending(this)">
+    <figcaption>The continued-treatment workflow, documentation and follow-up.</figcaption>
+  </figure>
+
+  <h3>Scenario C: minor finishing objectives</h3>
+  <p>Example doctor instruction: "There is a 0.2 mm space between the upper right one and upper right two. Please place a thick lace at the two to two to close it. We will do one more check if the space is closed."</p>
+  <div class="modelnote"><span class="q">Document</span>0.2 mm space UR1-UR2 (#8-#7); thick upper 2-2 lace per doctor; recheck closure and obtain final approval.</div>
+  <div class="note">
+    <span class="calloutlabel">GPS note</span>
+    <p>"40 min CFD recheck"; interval per doctor. Do not schedule a debond until it is approved.</p>
+  </div>
+
+  <h2 id="qc"><span class="h2num">Section 8</span>Final quality control and documentation</h2>
+
+  <h3>Before the patient leaves</h3>
+  <ul>
+    <li>Verify wire orientation and full engagement, including torque in the bracket slots.</li>
+    <li>Check finishing bends and steel ties; replace lace ties or power chain as indicated.</li>
+    <li>Check for poking wires and maintain closed spaces.</li>
+    <li>If wire insertion is unusually difficult, stop and check whether the wire was flipped. Do not force it.</li>
+    <li>Document the doctor's decision, retention arrangements, treatment performed and next visit.</li>
+  </ul>
+
+  <figure class="info">
+    <img loading="lazy" alt="Final chairside quality control checklist before the patient leaves the chair"
+         src="img/cfd-final-qc-checklist.png" data-kind="Infographic" data-title="Final Chairside Quality Control Checklist"
+         data-note="The final chairside quality control checklist." data-file="img/cfd-final-qc-checklist.png" onerror="mediaPending(this)">
+    <figcaption>The final chairside quality control checklist, before the patient leaves the chair.</figcaption>
+  </figure>
+
+  <h3>Interactive final QC (this session only, nothing is saved)</h3>
+  <div class="qcwrap">
+    <ul>
+      <li><label><input type="checkbox"> Doctor's prescribed finishing instructions completed, as applicable</label></li>
+      <li><label><input type="checkbox"> Archwires secure with no poking wires</label></li>
+      <li><label><input type="checkbox"> Torque fully engaged in bracket slots</label></li>
+      <li><label><input type="checkbox"> Steel ties placed where indicated</label></li>
+      <li><label><input type="checkbox"> Lace ties secure and correctly positioned</label></li>
+      <li><label><input type="checkbox"> Oral hygiene evaluated and graded (E / G / F / P)</label></li>
+      <li><label><input type="checkbox"> Elastic instructions reviewed, if applicable</label></li>
+      <li><label><input type="checkbox"> Elastics, wax and oral hygiene supplies replenished</label></li>
+      <li><label><input type="checkbox"> Treatment card and GPS note completed</label></li>
+      <li><label><input type="checkbox"> Next appointment instructions confirmed (recheck, debond or continued treatment)</label></li>
+    </ul>
+    <div class="resetrow"><button type="button" class="resetbtn" onclick="this.closest('.qcwrap').querySelectorAll('input').forEach(function(c){c.checked=false;});">Reset checklist</button></div>
+  </div>
+
+  <h3>Dolphin CFD note template</h3>
+  <div class="copyblock">
+    <button type="button" class="copybtn" data-copy="#cfd-template">Copy</button>
+    <pre id="cfd-template">Treatment time / estimate / completion deadline:
+Patient satisfaction / guardian satisfaction / concerns:
+Alignment / spaces / symmetry:
+OJ / OB / midlines / bite:
+Torque or inclination / black triangles / smile line or cant:
+Elastic compliance:
+LBR discussion and plan / scan status / smart retainers:
+Technician preliminary assessment / outstanding objectives:
+Orthodontist decision / treatment performed / quality control:
+NV (specific objectives and desired finish date, if applicable):
+GPS note (appointment type, minutes and doctor-directed interval):
+LBR plan / scan status:
+Financial review / TC or OM follow-up if applicable:
+Confirm note saved:</pre>
+  </div>
+
+  <h3>Example next-visit note</h3>
+  <div class="copyblock">
+    <button type="button" class="copybtn" data-copy="#cfd-nv">Copy</button>
+    <pre id="cfd-nv">NV: CFD. Evaluate UR3 rotation following finishing bend. Check lower
+anterior alignment and maintain spaces closed. L midline 1 mm L relative
+to U. Patient and mom otherwise satisfied. Patient would like debond
+before graduation. LBRs discussed; confirm final plan and scan as indicated.</pre>
+  </div>
+  <p class="calloutlabel" style="color:var(--muted)">Example notes are fictional and for training only. They contain no patient information.</p>
+
+  <details class="qa">
+    <summary>Practice-wide action points (pending implementation, not yet policy)</summary>
+    <div class="ans">
+      <ul>
+        <li>Maintain a shared TLC list for patients who need detailed finishing discussions, scheduled with one or two designated technicians.</li>
+        <li>Create a Spanish-language scheduling indicator to arrange language support.</li>
+        <li>The existing automated CFD email includes LBR information. A proposed addition would include no more than two questions and LBR information; confirm before implementing.</li>
+        <li>Introduce LBRs before the CFD, document inclusion in treatment, and coordinate front desk updates.</li>
+      </ul>
+    </div>
+  </details>
+
+  <h2 id="practice"><span class="h2num">Section 9</span>Recap and knowledge checks</h2>
+
+  <figure class="info">
+    <img loading="lazy" alt="Consult for debond ultra summary: the six-step technician workflow and the three possible outcomes"
+         src="img/cfd-ultra-summary.png" data-kind="Infographic" data-title="CFD Ultra Summary"
+         data-note="The six-step technician workflow and the three possible outcomes." data-file="img/cfd-ultra-summary.png" onerror="mediaPending(this)">
+    <figcaption>The technician workflow and the three possible outcomes, at a glance.</figcaption>
+  </figure>
+
+  <div class="note">
+    <span class="calloutlabel">The takeaway</span>
+    <p>A great technician anticipates questions, gathers information, identifies concerns and communicates effectively. The orthodontist makes the final decision; the technician makes that decision easier, more efficient and better informed. Own It. Better Every Day. Patients First. Teamwork.</p>
+  </div>
+
+  <h3>Reveal-answer exercises</h3>
+  <details class="qa"><summary>Patient happy, spaces closed, lower midline 1 mm off.</summary><div class="ans"><p>Document the measurement and recommend doctor evaluation. Do not assume more treatment is needed.</p></div></details>
+  <details class="qa"><summary>Patient satisfied, parent concerned about a rotated canine.</summary><div class="ans"><p>Identify the tooth, document the concern and brief the doctor.</p></div></details>
+  <details class="qa"><summary>Patient four months past estimated treatment time, minor aesthetic concerns.</summary><div class="ans"><p>Flag the duration and the specific concerns so the doctor can determine an appropriate endpoint.</p></div></details>
+  <details class="qa"><summary>Original photos show significant spacing, but retention has not been discussed.</summary><div class="ans"><p>Review the photos, educate about options and confirm the retention plan with the doctor.</p></div></details>
+  <details class="qa"><summary>A reinserted wire is unexpectedly difficult to engage.</summary><div class="ans"><p>Stop, check orientation and finishing bends, and seek assistance rather than forcing it.</p></div></details>
+
+  <h3>Quick checks</h3>
+  <details class="qa"><summary>A patient is committed to upper and lower 3-3 LBRs. What GPS duration do you schedule?</summary><div class="ans"><p>90 minutes, "Debond with LBRs (Upper 3-3 and Lower 3-3)." A debond without LBRs is 60 minutes, and a repeat CFD or recheck is 40 minutes.</p></div></details>
+  <details class="qa"><summary>A minor is satisfied and appears ready, but the parent has not given approval. Can you recommend scheduling the debond?</summary><div class="ans"><p>No. For a minor you need explicit parental or legal-guardian approval, and the orthodontist still authorizes the debond. Document the approval status as pending and brief the doctor.</p></div></details>
+  <details class="qa"><summary>What does changing the light bar from GREEN to BLUE mean?</summary><div class="ans"><p>That you are ready to meet the doctor in the conference room for the CFD. It is not debond approval.</p></div></details>
+  <details class="qa"><summary>The patient wants braces off before graduation. Where does that date go?</summary><div class="ans"><p>In both the Treatment Notes and the Next Visit notes. Document the desired date, but never guarantee it.</p></div></details>
+  <details class="qa"><summary>Treatment is six months past estimate with elastic noncompliance, and CS5 springs are being considered. What do you tell the family about cost?</summary><div class="ans"><p>Nothing final. A treatment extension and additional fees may apply but not automatically, and CS5 springs carry a separate appliance cost. The TC or office manager confirms any financial arrangement; the orthodontist determines treatment.</p></div></details>
+
+  <hr class="div">
+
+  <details class="qa">
+    <summary>Appendix A: supplemental clinical reference (optional)</summary>
+    <div class="ans">
+      <p>These source-derived references are not a required full diagnostic workup at every CFD.</p>
+      <p><strong>Molar and canine relationships.</strong> In Class I, the upper first molar mesiobuccal cusp aligns with the lower first molar buccal groove, and the upper canine lies between the lower canine and first premolar. Record right and left observations and deviations in mm as instructed.</p>
+      <p><strong>Crossbite and crowding.</strong> Record the involved teeth or side for anterior or posterior crossbite. Note spacing as localized or generalized. These are descriptive references, not diagnostic decisions.</p>
+      <p><strong>Oral hygiene and other findings.</strong> Assess oral hygiene using AO grades E / G / F / P. Note localized or generalized gingival inflammation, unusual lesions, asymmetry, bumps or missing teeth, and alert the doctor. Count teeth when directed.</p>
+      <p><strong>Facial profile.</strong> Observe the profile with the patient looking at a point on the wall, using forehead, upper lip and chin reference points. The orthodontist interprets the findings.</p>
+      <p class="calloutlabel" style="color:var(--muted)">Illustrative clinical photos are pending permissions and clinical review, so they are not shown here.</p>
+    </div>
+  </details>
+
+  <details class="qa">
+    <summary>Appendix B: supplemental facial evaluation (optional)</summary>
+    <div class="ans">
+      <p><strong>Facial height.</strong> The source describes short, average and long facial height patterns with mandibular plane and lip posture observations. These are advanced references, not CFD readiness criteria.</p>
+      <p><strong>Lip incompetence.</strong> Observe relaxed lips and chin strain with the posterior teeth together. Record lip separation in mm if instructed. Do not force lip posture.</p>
+      <p><strong>Occlusal cant.</strong> When instructed, position a tongue blade against the upper occlusal surfaces, slide posteriorly as tolerated, have the patient gently bite, and compare with the interpupillary line.</p>
+      <p><strong>Lip length and resting incisor display.</strong> With lips relaxed and slightly open, measure upper lip length from the nasolabial fold to the lower border of the upper lip, and resting incisor display from the lower border of the upper lip to the upper incisal edge.</p>
+      <p><strong>Full smile display.</strong> At a full smile, record exposed gingiva or tooth covered by the upper lip relative to the cervical margin if directed.</p>
+      <p class="calloutlabel" style="color:var(--muted)">Illustrative clinical photos are pending permissions and clinical review, so they are not shown here.</p>
+    </div>
+  </details>
+
+  <div class="checklist" data-day="19">
+    <h3>Lesson check-off</h3>
+    <label><input type="checkbox" id="cfd1"><span>Prepare for a CFD using treatment time, notes and finishing objectives.</span></label>
+    <label><input type="checkbox" id="cfd2"><span>Interview the patient and guardian and document feedback before the doctor presentation.</span></label>
+    <label><input type="checkbox" id="cfd3"><span>Record clinical observations without making independent diagnoses.</span></label>
+    <label><input type="checkbox" id="cfd4"><span>Confirm LBR status and complete the scan when indicated.</span></label>
+    <label><input type="checkbox" id="cfd5"><span>Deliver a 30-second briefing and run GREEN to BLUE correctly.</span></label>
+    <label><input type="checkbox" id="cfd6"><span>Handle each of the three outcomes with the correct GPS note.</span></label>
+    <label><input type="checkbox" id="cfd7"><span>Complete final QC and a full CFD note.</span></label>
+    <div class="progressbar"><div></div></div>
+    <div class="progresstext"></div>
+  </div>
+
+  <div class="signoff">
+    <h3>Lesson sign-off</h3>
+    <p>Run a CFD under supervision. The bar is complete, de-identified documentation, the correct GPS duration, and a clean 30-second briefing that leaves the clinical decision to the orthodontist.</p>
+    <div class="sigrow">
+      <div class="sigfield"><div class="sigline"></div><div class="siglabel">Trainee</div></div>
+      <div class="sigfield"><div class="sigline"></div><div class="siglabel">Doctor or clinic coordinator</div></div>
+      <div class="sigfield"><div class="sigline"></div><div class="siglabel">Date</div></div>
+    </div>
+  </div>
+
+  <nav class="pager" data-day="19"></nav>
+</div>
+<script src="days.js"></script>
+<script src="assets/manual.js"></script>
+<script>
+  document.querySelectorAll('.copybtn[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var el = document.querySelector(btn.getAttribute('data-copy'));
+      if(!el) return;
+      var text = el.innerText;
+      function done(){ var o=btn.textContent; btn.textContent='Copied'; setTimeout(function(){btn.textContent=o;},1400); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(text); done(); });
+      } else { fallback(text); done(); }
+      function fallback(t){
+        try{ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); }catch(e){}
+      }
+    });
+  });
+</script>
+</body>
+</html>
